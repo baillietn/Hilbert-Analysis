@@ -1,0 +1,47 @@
+# Generated MATLAB/Octave files
+*.asv
+*.m~
+*.autosave
+
+# Figure windows
+*.fig
+
+# Execution artifacts
+*.mat
+*.log
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+*.o
+*.so
+*.exe
+*.dll
+
+# Temporary files
+*.tmp
+*~
+
+# Python cache (if using Python)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node modules (if relevant)
+node_modules/
+
+# Environment
+.env
+.env.local
